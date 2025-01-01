@@ -1,1 +1,10 @@
-Raw Material Collection
+**The acquisition of raw materials in this mod is closely related to Archaeology. Understanding Vanilla's Archaeology system will make it easier to play this mod.
+。
+***
+* **How to obtain mod seeds**: <br>
+You may have already noticed some lone Blue Orchids in the Overworld. You need to craft a Brush, just like in Vanilla, and use it to sweep away the Suspicious Dirt buried beneath the Blue Orchids. This will grant you Soiled Seeds (Suspicious Dirt can also be found in the mod's structures). You can place them in water or let them get rained on to wash out random mod seeds.
+* **How to obtain seasonings**: <br>
+1. Brewing Barrel
+2. Salt Pan
+* **How to obtain famous dish spices**: <br>
+In the Overworld, find a Greenhouse or Abandoned Farmland structure; famous dish spices can be found inside. They can also be copied via recipes.
