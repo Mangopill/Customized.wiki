@@ -1,5 +1,4 @@
 [[Home]]
-
 ### Getting Started
 1. [[Raw Material Collection|Raw-Material-Collection]]
 2. [[Nutrient System|Nutrient-System]]
