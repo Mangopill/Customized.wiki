@@ -4,19 +4,35 @@
 You can view the nutritional values, estimated Nutrition and Saturation values after crafting custom food, as well as the estimated Effects by pressing the left Ctrl or right Ctrl key. It’s important to note that these values will change based on the number of the current ItemStack you are pointing at.
 * **Effects of Nutritional Values**: <br>
 Below are the effects provided by various nutrients or combinations of nutrients, as well as their functions. Nutrients marked with an asterisk (*) indicate Powerful Effects, those marked with a hashtag (#) will reduce the custom food’s Nutrition, and those marked with a dollar sign ($) will reduce the custom food’s Saturation.
-1. ![Iced](https://github.com/user-attachments/assets/4d70bef8-2b40-495f-902c-e65f20a2aa1d)Cold -> Iced
-2. Warm -> Warm Stomach
-3. ![Vitality](https://github.com/user-attachments/assets/89a6be67-8c3a-40e3-a4e9-12d0153f6fb1)Ecology -> *Vitality
-4. ![Antidote](https://github.com/user-attachments/assets/29254f2f-6dda-4d43-a315-33d325dada9d)Dread -> *Antidote
-5. ![Soar](https://github.com/user-attachments/assets/d82a1563-f731-4ad6-ab6b-430511d1a640)Nothingness -> *Soar
-6. Water and Protein | Water and Dietary Fiber -> Saturation -> Just vanilla
-7. ![Metabolism](https://github.com/user-attachments/assets/391c6c98-f953-48ac-9841-9e8cb70bfa61)Mineral and Vitamin and Dietary Fiber -> Metabolism
-8. ![Robust](https://github.com/user-attachments/assets/85e29a53-ecfc-4dc5-bd27-d774bf11c7dd)Protein and Lipid and Carbohydrate -> Robust
-9. ![Vitality Restoration](https://github.com/user-attachments/assets/6a72b2c3-fc66-4338-8a4e-c048a3fdc86c)Sour and Sweet -> Vitality Restoration
-10. ![Calorie Burn](https://github.com/user-attachments/assets/6087c034-b046-4dd6-9b17-5170bb1e0072)Bitter and Spicy -> Calorie Burn
-11. ![Smooth Blood Flow](https://github.com/user-attachments/assets/1ca9042d-0a8a-4704-ae4e-92897ae8d1b2)Salty and Numbing -> Smooth Blood Flow
-12. ![Mental Stimulation](https://github.com/user-attachments/assets/d771a56e-370e-443d-8dae-f898d3fcdb20)Fresh and Fragrant -> Mental Stimulation
-13. ![Appetite Boost](https://github.com/user-attachments/assets/a1e33b84-e2f9-4e46-9054-cb187dbf8f02)Sour and Spicy -> Appetite Boost
-14. Sweet and Spicy -> Sustained Energy
-15. Bitter and Numbing -> Stress Relief
-16. ![Hydration And Plumpness](https://github.com/user-attachments/assets/6bf518a6-f305-4b82-bd4b-9745bd1ee3e4)Fresh and Salty -> Hydration And Plumpness
+1. ![Iced](https://github.com/user-attachments/assets/4d70bef8-2b40-495f-902c-e65f20a2aa1d)Cold -> Iced<br>
+This MobEffect can extinguish the fire on the entity when it is no longer in contact with a fire source.
+2. Warm -> Warm Stomach<br>
+This MobEffect allows the player to walk on powder snow.
+3. ![Vitality](https://github.com/user-attachments/assets/89a6be67-8c3a-40e3-a4e9-12d0153f6fb1)Ecology -> *Vitality<br>
+This MobEffect can increase the player's health regeneration speed, as well as MOVEMENT_SPEED, ATTACK_SPEED, MAX_HEALTH, and ATTACK_DAMAGE.
+4. ![Antidote](https://github.com/user-attachments/assets/29254f2f-6dda-4d43-a315-33d325dada9d)Dread -> *Antidote<br>
+This MobEffect can remove harmful effect from the entity and convert the harmful effect into health points.
+5. ![Soar](https://github.com/user-attachments/assets/d82a1563-f731-4ad6-ab6b-430511d1a640)Nothingness -> *Soar<br>
+This MobEffect allows the player to stay flying, but prevents them from landing.
+6. Water and Protein | Water and Dietary Fiber -> Saturation<br>
+Just vanilla.
+7. ![Metabolism](https://github.com/user-attachments/assets/391c6c98-f953-48ac-9841-9e8cb70bfa61)Mineral and Vitamin and Dietary Fiber -> Metabolism<br>
+This MobEffect can increase the player's health regeneration speed, but it will slightly accelerate food consumption.
+8. ![Robust](https://github.com/user-attachments/assets/85e29a53-ecfc-4dc5-bd27-d774bf11c7dd)Protein and Lipid and Carbohydrate -> Robust<br>
+This MobEffect can increase MAX_HEALTH, ATTACK_DAMAGE, and grant DAMAGE_RESISTANCE.
+9. ![Vitality Restoration](https://github.com/user-attachments/assets/6a72b2c3-fc66-4338-8a4e-c048a3fdc86c)Sour and Sweet -> Vitality Restoration<br>
+This MobEffect grants the player the DAMAGE_RESISTANCE effect upon activation and increases their maximum health.
+10. ![Calorie Burn](https://github.com/user-attachments/assets/6087c034-b046-4dd6-9b17-5170bb1e0072)Bitter and Spicy -> Calorie Burn<br>
+This MobEffect can increase the player's attack speed, movement speed, and mining speed.
+11. ![Smooth Blood Flow](https://github.com/user-attachments/assets/1ca9042d-0a8a-4704-ae4e-92897ae8d1b2)Salty and Numbing -> Smooth Blood Flow<br>
+This MobEffect can enhance the entity's health regeneration.
+12. ![Mental Stimulation](https://github.com/user-attachments/assets/d771a56e-370e-443d-8dae-f898d3fcdb20)Fresh and Fragrant -> Mental Stimulation<br>
+This MobEffect can make the player luckier.
+13. ![Appetite Boost](https://github.com/user-attachments/assets/a1e33b84-e2f9-4e46-9054-cb187dbf8f02)Sour and Spicy -> Appetite Boost<br>
+This MobEffect can increase the player's damage.
+14. Sweet and Spicy -> Sustained Energy<br>
+This MobEffect can give the player the DAMAGE_RESISTANCE effect.
+15. Bitter and Numbing -> Stress Relief<br>
+This MobEffect can accelerate the player's health regeneration.
+16. ![Hydration And Plumpness](https://github.com/user-attachments/assets/6bf518a6-f305-4b82-bd4b-9745bd1ee3e4)Fresh and Salty -> Hydration And Plumpness<br>
+This MobEffect can give the player the HEAL effect.
