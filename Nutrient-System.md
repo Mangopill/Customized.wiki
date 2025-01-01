@@ -20,19 +20,19 @@ Just vanilla.
 This MobEffect can increase the player's health regeneration speed, but it will slightly accelerate food consumption.
 8. ![Robust](https://github.com/user-attachments/assets/85e29a53-ecfc-4dc5-bd27-d774bf11c7dd)Protein and Lipid and Carbohydrate -> Robust<br>
 This MobEffect can increase MAX_HEALTH, ATTACK_DAMAGE, and grant DAMAGE_RESISTANCE.
-9. ![Vitality Restoration](https://github.com/user-attachments/assets/6a72b2c3-fc66-4338-8a4e-c048a3fdc86c)Sour and Sweet -> Vitality Restoration<br>
+9. ![Vitality Restoration](https://github.com/user-attachments/assets/6a72b2c3-fc66-4338-8a4e-c048a3fdc86c)Sour and Sweet -> $Vitality Restoration<br>
 This MobEffect grants the player the DAMAGE_RESISTANCE effect upon activation and increases their maximum health.
-10. ![Calorie Burn](https://github.com/user-attachments/assets/6087c034-b046-4dd6-9b17-5170bb1e0072)Bitter and Spicy -> Calorie Burn<br>
+10. ![Calorie Burn](https://github.com/user-attachments/assets/6087c034-b046-4dd6-9b17-5170bb1e0072)Bitter and Spicy -> #Calorie Burn<br>
 This MobEffect can increase the player's attack speed, movement speed, and mining speed.
-11. ![Smooth Blood Flow](https://github.com/user-attachments/assets/1ca9042d-0a8a-4704-ae4e-92897ae8d1b2)Salty and Numbing -> Smooth Blood Flow<br>
+11. ![Smooth Blood Flow](https://github.com/user-attachments/assets/1ca9042d-0a8a-4704-ae4e-92897ae8d1b2)Salty and Numbing -> #$Smooth Blood Flow<br>
 This MobEffect can enhance the entity's health regeneration.
-12. ![Mental Stimulation](https://github.com/user-attachments/assets/d771a56e-370e-443d-8dae-f898d3fcdb20)Fresh and Fragrant -> Mental Stimulation<br>
+12. ![Mental Stimulation](https://github.com/user-attachments/assets/d771a56e-370e-443d-8dae-f898d3fcdb20)Fresh and Fragrant -> #Mental Stimulation<br>
 This MobEffect can make the player luckier.
-13. ![Appetite Boost](https://github.com/user-attachments/assets/a1e33b84-e2f9-4e46-9054-cb187dbf8f02)Sour and Spicy -> Appetite Boost<br>
+13. ![Appetite Boost](https://github.com/user-attachments/assets/a1e33b84-e2f9-4e46-9054-cb187dbf8f02)Sour and Spicy -> #$Appetite Boost<br>
 This MobEffect can increase the player's damage.
-14. Sweet and Spicy -> Sustained Energy<br>
+14. Sweet and Spicy -> #$Sustained Energy<br>
 This MobEffect can give the player the DAMAGE_RESISTANCE effect.
-15. Bitter and Numbing -> Stress Relief<br>
+15. Bitter and Numbing -> #$Stress Relief<br>
 This MobEffect can accelerate the player's health regeneration.
-16. ![Hydration And Plumpness](https://github.com/user-attachments/assets/6bf518a6-f305-4b82-bd4b-9745bd1ee3e4)Fresh and Salty -> Hydration And Plumpness<br>
+16. ![Hydration And Plumpness](https://github.com/user-attachments/assets/6bf518a6-f305-4b82-bd4b-9745bd1ee3e4)Fresh and Salty -> #$Hydration And Plumpness<br>
 This MobEffect can give the player the HEAL effect.
