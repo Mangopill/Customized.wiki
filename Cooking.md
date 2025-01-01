@@ -1,1 +1,1 @@
-![Brewing Barrel](https://imgur.com/a/yTQV7yu)
+![Brewing Barrel](https://media.forgecdn.net/attachments/1054/441/brewing-barrel.png)
