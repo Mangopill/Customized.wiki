@@ -6,7 +6,7 @@ You may have already noticed some lone Blue Orchids in the Overworld. You need t
 * **How to Plant Rice**: <br>
 Plant rice on dirt with water above it. Once the rice is fully grown, use a hoe to harvest the upper part.
 * **How to obtain seasonings**: <br>
-1. [[Brewing Barrel|Cooking]]
+1. [[Brewing Barrel|Cooking#brewing-barrel]]
 2. Salt Pan: Ensure the Salt Pan is exposed to the sky. Right-click the Salt Pan with a Water Bottle, and there will be a chance to generate salt during the day.
 ![image](https://github.com/user-attachments/assets/e46a1d99-cda3-4864-89fd-d452419d49f7)
 * **How to obtain famous dish spices**: <br>
