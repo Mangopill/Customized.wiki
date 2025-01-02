@@ -1,6 +1,8 @@
 ## The acquisition of raw materials in this mod is closely related to Archaeology. Understanding Vanilla's Archaeology system will make it easier to play this mod.
 * **How to obtain mod seeds**: <br>
 You may have already noticed some lone Blue Orchids in the Overworld. You need to craft a Brush, just like in Vanilla, and use it to sweep away the Suspicious Dirt buried beneath the Blue Orchids. This will grant you Soiled Seeds (Suspicious Dirt can also be found in the mod's structures). You can place them in water or let them get rained on to wash out random mod seeds.
+* **How to Plant Rice**: <br>
+Plant rice on dirt with water above it. Once the rice is fully grown, use a hoe to harvest the upper part.
 * **How to obtain seasonings**: <br>
 1. Brewing Barrel
 2. Salt Pan
