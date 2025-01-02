@@ -5,6 +5,6 @@ You may have already noticed some lone Blue Orchids in the Overworld. You need t
 Plant rice on dirt with water above it. Once the rice is fully grown, use a hoe to harvest the upper part.
 * **How to obtain seasonings**: <br>
 1. Brewing Barrel
-2. Salt Pan
+2. Salt Pan: Ensure the Salt Pan is exposed to the sky. Right-click the Salt Pan with a Water Bottle, and there will be a chance to generate salt during the day.
 * **How to obtain famous dish spices**: <br>
 In the Overworld, find a Greenhouse or Abandoned Farmland structure; famous dish spices can be found inside. They can also be copied via recipes.
