@@ -1,8 +1,8 @@
 ## General Actions
 Right-click on the container to place the item in your hand, and shift + right-click to take out all items.
 ### Casserole
-
+Use a Water Bucket and right-click to add water. Right-click a Casserole with a Casserole Lid to speed up cooking. Use a Spoon and right-click a Casserole without a lid to accelerate cooking. You can heat the Casserole by placing a heat source block underneath it.
 ### Soup Bowl
-
+Shift + right-click on the Casserole to retrieve the stew inside. Hold right-click to eat the stew. Shift + right-click on a regular block will place the Soup Bowl as a block, and right-click on the block to eat from it.
 ### Brewing Barrel
 ![Brewing Barrel](https://github.com/user-attachments/assets/73454bdc-3fe1-4151-89e7-d6d69c5e722c)
