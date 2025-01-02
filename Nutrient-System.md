@@ -6,7 +6,7 @@ You can view the nutritional values, estimated Nutrition and Saturation values a
 Below are the effects provided by various nutrients or combinations of nutrients, as well as their functions. Nutrients marked with an asterisk (*) indicate Powerful Effects, those marked with a hashtag (#) will reduce the custom food’s Nutrition, and those marked with a dollar sign ($) will reduce the custom food’s Saturation.
 1. ![Iced](https://github.com/user-attachments/assets/4d70bef8-2b40-495f-902c-e65f20a2aa1d)Iced -> Cold<br>
 This MobEffect can extinguish the fire on the entity when it is no longer in contact with a fire source.
-2. Warm Stomach -> Warm<br>
+2. ![warm_stomach](https://github.com/user-attachments/assets/e02b77ca-8452-4d76-a166-e8be49263802)Warm Stomach -> Warm<br>
 This MobEffect allows the player to walk on powder snow.
 3. ![Vitality](https://github.com/user-attachments/assets/89a6be67-8c3a-40e3-a4e9-12d0153f6fb1)*Vitality -> Ecology<br>
 This MobEffect can increase the player's health regeneration speed, as well as MOVEMENT_SPEED, ATTACK_SPEED, MAX_HEALTH, and ATTACK_DAMAGE.
@@ -30,9 +30,9 @@ This MobEffect can enhance the entity's health regeneration.
 This MobEffect can make the player luckier.
 13. ![Appetite Boost](https://github.com/user-attachments/assets/a1e33b84-e2f9-4e46-9054-cb187dbf8f02)#$Appetite Boost -> Sour and Spicy<br>
 This MobEffect can increase the player's damage.
-14. #$Sustained Energy -> Sweet and Spicy<br>
+14. ![sustained_energy](https://github.com/user-attachments/assets/f2f8e157-5a3a-41a0-ba29-51d34fda44f9)#$Sustained Energy -> Sweet and Spicy<br>
 This MobEffect can give the player the DAMAGE_RESISTANCE effect.
-15. #$Stress Relief -> Bitter and Numbing<br>
+15. ![stress_relief](https://github.com/user-attachments/assets/7ef0f69b-5b2f-42a3-b655-6e4ad4ea7746)#$Stress Relief -> Bitter and Numbing<br>
 This MobEffect can accelerate the player's health regeneration.
 16. ![Hydration And Plumpness](https://github.com/user-attachments/assets/6bf518a6-f305-4b82-bd4b-9745bd1ee3e4)#$Hydration And Plumpness -> Fresh and Salty<br>
 This MobEffect can give the player the HEAL effect.
