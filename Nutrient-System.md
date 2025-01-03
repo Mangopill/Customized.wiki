@@ -1,9 +1,9 @@
 ## Nutrient System Determines the Nutritional Value and Effects of Custom Food Items.
 * **How to View Nutritional Values**: <br>
-![Nutrient System](https://github.com/user-attachments/assets/a98b9a84-8b43-402a-a8cb-88ee92227a14)
-You can view the nutritional values, estimated Nutrition and Saturation values after crafting custom food, as well as the estimated Effects by pressing the left Ctrl or right Ctrl key. It’s important to note that these values will change based on the number of the current ItemStack you are pointing at.
+> ![Nutrient System](https://github.com/user-attachments/assets/a98b9a84-8b43-402a-a8cb-88ee92227a14)
+> You can view the nutritional values, estimated Nutrition and Saturation values after crafting custom food, as well as the estimated Effects by pressing the left Ctrl or right Ctrl key. It’s important to note that these values will change based on the number of the current ItemStack you are pointing at.
 * **Effects of Nutritional Values**: <br>
-Below are the effects provided by various nutrients or combinations of nutrients, as well as their functions. Nutrients marked with an asterisk (*) indicate Powerful Effects, those marked with a hashtag (#) will reduce the custom food’s Nutrition, and those marked with a dollar sign ($) will reduce the custom food’s Saturation.
+> Below are the effects provided by various nutrients or combinations of nutrients, as well as their functions. Nutrients marked with an asterisk (*) indicate Powerful Effects, those marked with a hashtag (#) will reduce the custom food’s Nutrition, and those marked with a dollar sign ($) will reduce the custom food’s Saturation.
 1. ![Iced](https://github.com/user-attachments/assets/4d70bef8-2b40-495f-902c-e65f20a2aa1d)Iced -> Cold<br>
 > This MobEffect can extinguish the fire on the entity when it is no longer in contact with a fire source.
 2. ![Warm Stomach](https://github.com/user-attachments/assets/e02b77ca-8452-4d76-a166-e8be49263802)Warm Stomach -> Warm<br>
