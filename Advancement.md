@@ -10,7 +10,7 @@
 > Earned when the player brews a finished product in the Brewing Barrel.
 4. Secret Ingredients in the Soup: <br>
 > Earned when the player consumes a normal custom stew.
-5. The Persistence of a Food Lover
+5. The Persistence of a Food Lover: <br>
 > ![The Persistence of a Food Lover](https://github.com/user-attachments/assets/6f746b35-992e-4af2-a29c-e4f8b57e2b13)
 > Earned when the player consumes a disgusting custom stew.
 6. What is this...?: <br>
