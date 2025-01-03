@@ -5,4 +5,5 @@ Use a Water Bucket and right-click to add water. Right-click a Casserole with a 
 ### Soup Bowl
 Shift + right-click on the Casserole to retrieve the stew inside. Hold right-click to eat the stew. Shift + right-click on a regular block will place the Soup Bowl as a block, and right-click on the block to eat from it.
 ### Brewing Barrel
+When the items input match the correct recipe, the Brewing Barrel will start crafting. The crafting progress can be viewed through the Brewing Barrel's progress bar. Once the crafting is complete, right-click the Brewing Barrel with the corresponding item to retrieve the crafted item.
 ![Brewing Barrel](https://github.com/user-attachments/assets/73454bdc-3fe1-4151-89e7-d6d69c5e722c)
