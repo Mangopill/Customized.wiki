@@ -1,6 +1,8 @@
 ## Famous Dish is a separate type of dish outside of custom foods. To make a Famous Dish, you need to first prepare the following special ingredients.
-1. Famous Dish Plate: Crafted in the crafting table.
-2. [[Famous Dish Spice|Raw-Material-Collection]]
+> 1. Famous Dish Plate: Crafted in the crafting table.
+> 2. [[Famous Dish Spice|Raw-Material-Collection]]
+### Crafting a Famous Dish
+> Place the correct ingredients into the Casserole (don’t forget to add the Famous Dish Spice!). After cooking is complete, right-click the Casserole with the Famous Dish Plate to retrieve the Famous Dish.
 
 
 
