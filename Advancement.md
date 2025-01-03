@@ -14,7 +14,7 @@
 > ![The Persistence of a Food Lover](https://github.com/user-attachments/assets/6f746b35-992e-4af2-a29c-e4f8b57e2b13)
 > Earned when the player consumes a disgusting custom stew.
 6. What is this...?: <br>
-> ![What is this...?:](https://github.com/user-attachments/assets/ca32b95f-bb02-454b-bb54-e29aaa64e52f)
+> ![What is this...?](https://github.com/user-attachments/assets/ca32b95f-bb02-454b-bb54-e29aaa64e52f)
 > Earned when the player finds the greenhouse.
 7. The Legend on the Dining Table: <br>
 > Earned when the player uses a famous dish plate to take out a famous dish.
