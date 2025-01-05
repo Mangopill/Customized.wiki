@@ -19,7 +19,7 @@
 7. The Legend on the Dining Table: <br>
 > Earned when the player uses a famous dish plate to take out a famous dish.
 <details>
-  <summary>Click to view hidden achievements</summary>
+  <summary>Click to view hidden advancement</summary>
 
 8. Master of Culinary Arts: <br>
 > ![Master of Culinary Arts](https://github.com/user-attachments/assets/46dbbb88-184b-47ca-b055-1773dfbfe855)<br>
