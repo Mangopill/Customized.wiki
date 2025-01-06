@@ -35,4 +35,4 @@
 15. ![Stress Relief](https://github.com/user-attachments/assets/7ef0f69b-5b2f-42a3-b655-6e4ad4ea7746)#$Stress Relief -> Bitter and Numbing<br>
 > This MobEffect can accelerate the player's health regeneration.
 16. ![Hydration And Plumpness](https://github.com/user-attachments/assets/6bf518a6-f305-4b82-bd4b-9745bd1ee3e4)#$Hydration And Plumpness -> Fresh and Salty<br>
-> This MobEffect can give the player the HEAL effect.
+> This MobEffect can give the player the HEAL effect. On top of that, it will also continuously grant the WATER_BREATHING effect.
