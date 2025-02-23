@@ -5,6 +5,7 @@
 ![Soiled Seed](https://github.com/user-attachments/assets/36657950-7c08-4681-83a0-7f5cd3a38645)
 * **How to Plant Rice**: <br>
 > Plant rice on dirt with water above it. Once the rice is fully grown, use a hoe to harvest the upper part.
+> ![Rice](https://github.com/user-attachments/assets/f307cc2a-d6e6-49fd-bfc7-09d8964291c9)
 * **How to obtain seasonings**: <br>
 > 1. [[Brewing Barrel|Cooking#brewing-barrel]]
 > 2. Salt Pan: Ensure the Salt Pan is exposed to the sky. Right-click the Salt Pan with a Water Bottle, and there will be a chance to generate salt during the day.
