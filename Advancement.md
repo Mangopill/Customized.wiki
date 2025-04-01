@@ -9,6 +9,7 @@
 > ![The Way of Fine Brewing](https://github.com/user-attachments/assets/ece87643-cb10-4f1b-8ff5-bf6005b1f628)<br>
 > Earned when the player brews a finished product in the Brewing Barrel.
 4. Secret Ingredients in the Soup: <br>
+> ![Secret Ingredients in the Soup](https://github.com/user-attachments/assets/5dfdc1e8-f956-4856-8bb6-a4b7fb2777fc)<br>
 > Earned when the player consumes a normal custom stew.
 5. The Persistence of a Food Lover: <br>
 > ![The Persistence of a Food Lover](https://github.com/user-attachments/assets/6f746b35-992e-4af2-a29c-e4f8b57e2b13)<br>
@@ -17,6 +18,7 @@
 > ![What is this...?](https://github.com/user-attachments/assets/ca32b95f-bb02-454b-bb54-e29aaa64e52f)<br>
 > Earned when the player finds the greenhouse.
 7. The Legend on the Dining Table: <br>
+> ![The Legend on the Dining Table](https://github.com/user-attachments/assets/8e0c4018-a7ac-4bc2-a10e-d81c81385541)<br>
 > Earned when the player uses a famous dish plate to take out a famous dish.
 <details>
   <summary>Click to view hidden advancement</summary>
