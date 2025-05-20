@@ -1,6 +1,6 @@
 ## Nutrient System Determines the Nutritional Value and Effects of Custom Food Items.
 * **How to View Nutritional Values**: <br>
-> ![Nutrient System](https://github.com/user-attachments/assets/a98b9a84-8b43-402a-a8cb-88ee92227a14)
+> ![Nutrient System](https://github.com/user-attachments/assets/4e4d3d1a-71f1-4b1c-aeaa-2d8aa6ae3a12)
 > You can view the nutritional values, estimated Nutrition and Saturation values after crafting custom food, as well as the estimated Effects by pressing the left Ctrl or right Ctrl key. It’s important to note that these values will change based on the number of the current ItemStack you are pointing at.
 * **Effects of Nutritional Values**: <br>
 > Below are the effects provided by various nutrients or combinations of nutrients, as well as their functions. Nutrients marked with an asterisk (*) indicate Powerful Effects, those marked with a hashtag (#) will reduce the custom food’s Nutrition, and those marked with a dollar sign ($) will reduce the custom food’s Saturation.
@@ -14,8 +14,8 @@
 > This MobEffect can remove harmful effect from the entity and convert the harmful effect into health points.
 5. ![Soar](https://github.com/user-attachments/assets/d82a1563-f731-4ad6-ab6b-430511d1a640)*Soar -> Nothingness<br>
 > This MobEffect allows the player to stay flying, but prevents them from landing.
-6. Saturation -> Water and Protein | Water and Dietary Fiber<br>
-> Just vanilla.
+6. ![Noctenergy Surge](https://github.com/user-attachments/assets/5e804b7e-0dbc-450f-91c3-d975a5ba20e8)Noctenergy Surge -> Water and Protein | Water and Dietary Fiber<br>
+> This effect prevents Phantoms from spawning near the player and grants the Night Vision effect.
 7. ![Metabolism](https://github.com/user-attachments/assets/391c6c98-f953-48ac-9841-9e8cb70bfa61)Metabolism -> Mineral and Vitamin and Dietary Fiber<br>
 > This MobEffect can increase the player's health regeneration speed, but it will slightly accelerate food consumption.
 8. ![Robust](https://github.com/user-attachments/assets/85e29a53-ecfc-4dc5-bd27-d774bf11c7dd)Robust -> Protein and Lipid and Carbohydrate<br>
